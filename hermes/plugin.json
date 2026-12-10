@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agentapigate",
+  "version": "1.0.0",
+  "description": "Query 300+ real-time web, SERP, social, B2B firmographic, e-commerce, and market data endpoints through a single normalized read-only MCP gateway.",
+  "author": {
+    "name": "AgentAPIGate",
+    "email": "support@agentapigate.ai",
+    "url": "https://agentapigate.ai"
+  },
+  "homepage": "https://agentapigate.ai/docs",
+  "repository": "https://github.com/agentapigate-dev/agentapigate-hermes-plugin",
+  "license": "MIT",
+  "keywords": [
+    "web-search",
+    "serp",
+    "scraping",
+    "b2b-data",
+    "mcp",
+    "x402"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "agentapigate": {
+          "trust": "untrusted",
+          "timeout": 60
+        }
+      }
+    }
+  }
+}
