@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "agentapigate",
+  "version": "1.0.0",
+  "description": "Query 300+ real-time web, SERP, social, B2B firmographic, job postings, and e-commerce data endpoints through a single normalized read-only MCP gateway.",
+  "author": {
+    "name": "AgentAPIGate",
+    "email": "support@agentapigate.ai",
+    "url": "https://agentapigate.ai"
+  },
+  "homepage": "https://agentapigate.ai/docs",
+  "repository": "https://github.com/agentapigate-dev/agentapigate-hermes-plugin",
+  "license": "MIT",
+  "keywords": [
+    "web-search",
+    "serp",
+    "b2b-data",
+    "job-postings",
+    "ecommerce",
+    "mcp",
+    "x402"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "agentapigate": {
+          "trust": "untrusted",
+          "timeout": 60
+        }
+      }
+    },
+    "com.openai.interface": {
+      "displayName": "AgentAPIGate Real-Time Web Data",
+      "shortDescription": "300+ normalized read-only SERP, social, B2B, jobs, and e-commerce MCP tools.",
+      "category": "Search & Data"
+    }
+  }
+}
